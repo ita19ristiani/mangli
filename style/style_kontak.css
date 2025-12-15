@@ -1,0 +1,259 @@
+/* =====================================================
+   RESET
+===================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(180deg, #f4f6f8, #eceff3);
+  color: #222;
+  overflow-x: hidden;
+}
+
+/* =====================================================
+   NAVBAR (FIXED)
+===================================================== */
+.navbar {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 48px;
+  margin-right: 12px;
+}
+
+.logo-text h2 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.logo-text span {
+  font-size: 13px;
+  color: #666;
+}
+
+/* NAV LINKS */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  font-size: 16px;
+  color: #333;
+  position: relative;
+}
+
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 3px;
+  background: #ff6b00;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #ff6b00;
+}
+
+.nav-links li a:hover::after,
+.nav-links li a.active::after {
+  width: 100%;
+}
+
+/* =====================================================
+   HAMBURGER
+===================================================== */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 28px;
+  height: 3px;
+  background: #333;
+  border-radius: 3px;
+  transition: 0.3s ease;
+}
+
+/* =====================================================
+   KONTAK (TINGGI SESUAI ISI)
+===================================================== */
+.kontak-full {
+  margin-top: 70px;           /* tepat di bawah navbar */
+  padding: 40px 0;            /* 🔧 jarak atas & bawah rapi */
+  display: flex;
+  align-items: center;
+  background: linear-gradient(120deg, #ffffff, #fff3e0);
+}
+
+.kontak-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  padding: 0 24px;
+  align-items: center;
+}
+
+/* =====================================================
+   KIRI (INFO)
+===================================================== */
+.kontak-kiri h1 {
+  font-size: 40px;
+  color: #ff6b00;
+  margin-bottom: 12px;
+}
+
+.kontak-kiri .desc {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.info-item {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.info-box {
+  margin-top: 14px;
+  padding: 14px;
+  background: rgba(255,107,0,0.12);
+  border-left: 5px solid #ff6b00;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* =====================================================
+   KANAN (FORM)
+===================================================== */
+.kontak-kanan {
+  background: #fff;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.kontak-kanan h2 {
+  margin-bottom: 14px;
+  color: #ff6b00;
+}
+
+.kontak-kanan form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.kontak-kanan textarea {
+  resize: none;
+  height: 100px;
+}
+
+.kontak-kanan button {
+  margin-top: 6px;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+footer {
+  background: #222;
+  color: #ddd;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-logo {
+  width: 60px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  margin: 5px 0;
+}
+
+.icon {
+  width: 20px;
+}
+
+.footer-copy {
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+@media (max-width: 768px) {
+
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 70px;
+    right: -260px;
+    width: 230px;
+    background: #ffffff;
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+    box-shadow: -4px 0 12px rgba(0,0,0,0.2);
+    border-radius: 10px 0 0 10px;
+    transition: 0.35s ease-in-out;
+    z-index: 2000;
+  }
+
+  .nav-links.active {
+    right: 10px;
+  }
+
+  .kontak-wrapper {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .kontak-full {
+    height: auto;
+    padding-bottom: 20px;
+  }
+}

@@ -1,0 +1,1 @@
+var json_PointKecamatan_3 = {"type":"FeatureCollection","name":"PointKecamatan_3","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":"1","Nama":"Kantor Kecamatan Randudongkal"},"geometry":{"type":"Point","coordinates":[109.317059937709431,-7.099249837479986]}}]}
